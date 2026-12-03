@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0002-add-two-numbers) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0237-delete-node-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Math
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0075-sort-colors) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Saurabh-Borgaonkar/Leetcode_ProblemsWithCpp/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Divide and Conquer
 |  |
